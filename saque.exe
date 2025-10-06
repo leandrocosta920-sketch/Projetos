@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+    int opcao;
+    float saldo = 0.0; // Initialize saldo to 0.0
+
+printf("2. Fazer depósito\n");
+printf("3. Fazer saque\n");
+scanf("%d", &opcao);
+
+switch (opcao)
+{
+case 1:
+  printf(" O seu saldo é: R$ %f\n", saldo );
